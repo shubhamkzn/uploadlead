@@ -1,0 +1,18 @@
+# Node.js dependencies
+node_modules/
+
+# Build directories
+dist/
+build/
+.env
+# Logs
+*.log
+
+# Environment files
+.env
+SqlQueris/
+
+# IDE and OS files
+.vscode/
+.DS_Store
+Thumbs.db
